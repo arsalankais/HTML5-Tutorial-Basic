@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> PROJECT2:REGISTER FORM OF A UNIVERITY </title>
+</head>
+<body>
+
+
+    <!-- IN THIS PROJECT I MADE A REGISTRATION FORM OF A UNIVERISTY BY USING FORMS TAGS -->
+
+
+    
+    <h1>UNIVERSITY REGISTRATION FORM</h1>
+    <P>please fill out the form below to register</P>
+    <hr>
+    <form>
+
+    <h2>PERSONAL DETAILS</h2>
+
+    <label for="name">First Name</label>
+    <input type="text" id="name" name="name" placeholder="e.g:Arjun" required>
+
+
+    <br><br>
+
+
+      <label for="surname">Last Name</label>
+    <input type="text" id="surname" name="surname" placeholder="e.g:Sharma" required>
+ 
+    <br><br>
+
+    <label for="dob">Date Of Birth</label>
+    <input type="date" id="dob" name="dob" required>
+
+    <br><br>
+
+    <h3>Gender</h3>
+
+     <label for="male">Male</label>
+        <input type="radio" name="usergender" id="male" value="male">
+        <br><br>
+
+
+        <label for="Female">Female</label>
+        <input type="radio" name="usergender" id="Female" value="Female">
+        <br><br>
+
+
+        <label for="others">Others</label>
+        <input type="radio"name="usergender" id="others" value="others">
+        <br><br>
+        <h3>Upload Your Photo</h3>
+        <input type="file" name="file">
+
+        <hr>
+
+        <h2>CONTACT INFORMATION</h2>
+
+        <label for="email">Email-Address</label>
+        <input type="email" id="email" class="email" placeholder="e.g:arsaln@gmsil.com" required>
+
+
+        <br><br>
+
+        
+        <label for="number">Phone Number</label>
+        <input type="tel" id="number" class="number" placeholder="e.g:97485893" required>
+
+        <br><br>
+
+        <label for="address">Mailing-Address</label>
+        <br>
+        <textarea name="address" id="address" rows="5" cols="10"></textarea>
+        <hr>
+
+        <h2>ACADEMIC INFORMATION</h2>
+
+
+
+        <label for="course">Select Your course</label>
+        <select name="course" id="course">
+            <option value="CSE">CSE</option>
+            <option value="MECHANICAL">MECHANICAL</option>
+            <option value="CIVIL">CIVIL</option>
+            <option value="ELECTRICAL">ELECTRICAL</option>
+        </select>
+
+        <br><br>
+
+
+        <h3>Extracuricural Activities</h3>
+
+        <label for="sports">Sports</label>
+        <input type="checkbox" name="interest" id="sports" value="sports">
+        <br><br>
+
+         <label for="Music">Music</label>
+        <input type="checkbox" name="interest" id="Music" value="Music">
+        <br><br>
+
+
+         <label for="Technology">Technology</label>
+        <input type="checkbox" name="interest" id="Technology" value="Technology">
+        <br><br>
+        
+        <label for="Volunter">Volunter</label>
+        <input type="checkbox" name="interest" id="Volunter" value="Volunter">
+        
+
+        <hr>
+
+
+        <h2>CREATE YOUR ACCUNT</h2>
+
+
+        <label for="pass">Create a Password</label>
+        <input type="password" name="pass" id="pass">
+        
+        <br><br>
+
+
+        <label for="secur">Sequrity Answer</label>
+        <input type="text" name="secur" id="secur" placeholder="what was your first pet name">
+
+        <br><br>
+
+
+    <label for="security">Security Questions</label>  
+    <input type="text" name="" id="">      
+
+<br><br>
+
+
+ <label for="agree">I agree the term and condition</label>
+        <input type="radio" name="agree" id="agree" value="agree">
+        <br><br>
+
+        <hr>
+
+
+        <button type="submit">Register</button>
+        <button type="reset">Clear Form</button>
+
+    </form>
+
+
+</body>
+</html>
